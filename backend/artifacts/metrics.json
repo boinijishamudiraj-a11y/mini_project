@@ -1,0 +1,616 @@
+{
+ "test_period": [
+  "2025-10-01",
+  "2025-12-31"
+ ],
+ "boosting_backend": "HistGradientBoosting (XGBoost not installed)",
+ "selected_model": {
+  "rain": "HistGradientBoosting (XGBoost not installed)",
+  "tmax": "Random Forest",
+  "tmin": "Random Forest"
+ },
+ "by_model": [
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "MAE": 1.7531473747784716,
+   "RMSE": 5.226815098068047,
+   "R2": 0.29760287964869814,
+   "n_test": 28152
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "MAE": 0.9143142411725952,
+   "RMSE": 1.272408778005892,
+   "R2": 0.9066621398169598,
+   "n_test": 28152
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "MAE": 0.9294322914539188,
+   "RMSE": 1.179867314879132,
+   "R2": 0.9580121241635884,
+   "n_test": 28152
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "MAE": 1.754083233890872,
+   "RMSE": 5.17895314712594,
+   "R2": 0.3104076854116705,
+   "n_test": 28152
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "MAE": 1.0653336196214582,
+   "RMSE": 1.4322427444777406,
+   "R2": 0.8817400233512199,
+   "n_test": 28152
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "MAE": 0.9737730987542247,
+   "RMSE": 1.2240604804669695,
+   "R2": 0.9548078173434329,
+   "n_test": 28152
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "MAE": 1.7189423408826077,
+   "RMSE": 7.046090846082805,
+   "R2": -0.2764532844170793,
+   "n_test": 28152
+  },
+  {
+   "model": "Train-period mean",
+   "variable": "rain",
+   "MAE": 4.987019902007911,
+   "RMSE": 7.006019896594682,
+   "R2": -0.2619762487110564,
+   "n_test": 28152
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "MAE": 0.7264993855410524,
+   "RMSE": 1.099101603894947,
+   "R2": 0.9303565606855488,
+   "n_test": 28152
+  },
+  {
+   "model": "Train-period mean",
+   "variable": "tmax",
+   "MAE": 4.599223082785312,
+   "RMSE": 6.079048193037381,
+   "R2": -1.130471357967402,
+   "n_test": 28152
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "MAE": 0.6410789916645941,
+   "RMSE": 0.8609900476489,
+   "R2": 0.977640925324341,
+   "n_test": 28152
+  },
+  {
+   "model": "Train-period mean",
+   "variable": "tmin",
+   "MAE": 6.766998357706348,
+   "RMSE": 8.472659143057548,
+   "R2": -1.1651950903310229,
+   "n_test": 28152
+  }
+ ],
+ "by_horizon": [
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 1,
+   "MAE": 1.7531473748,
+   "RMSE": 5.2268150981,
+   "R2": 0.2976028796
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 2,
+   "MAE": 2.6402134809,
+   "RMSE": 5.9387798072,
+   "R2": 0.082982852
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 3,
+   "MAE": 3.1004782892,
+   "RMSE": 6.2130136086,
+   "R2": -0.0177486766
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 4,
+   "MAE": 3.1840606822,
+   "RMSE": 6.1987339786,
+   "R2": -0.05771206
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 5,
+   "MAE": 3.259003367,
+   "RMSE": 6.1263455811,
+   "R2": -0.0927857869
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 6,
+   "MAE": 3.324189514,
+   "RMSE": 5.7243486986,
+   "R2": -0.1885624522
+  },
+  {
+   "model": "Random Forest",
+   "variable": "rain",
+   "horizon": 7,
+   "MAE": 3.4216106527,
+   "RMSE": 5.8052855273,
+   "R2": -0.2553467567
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 1,
+   "MAE": 0.9143142412,
+   "RMSE": 1.272408778,
+   "R2": 0.9066621398
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 2,
+   "MAE": 1.3495329577,
+   "RMSE": 1.8170618252,
+   "R2": 0.8102123423
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 3,
+   "MAE": 1.5968040383,
+   "RMSE": 2.1259782782,
+   "R2": 0.7412382149
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 4,
+   "MAE": 1.746313017,
+   "RMSE": 2.3172731894,
+   "R2": 0.6935249511
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 5,
+   "MAE": 1.8283911347,
+   "RMSE": 2.4229697026,
+   "R2": 0.665712602
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 6,
+   "MAE": 1.8756661238,
+   "RMSE": 2.4861241245,
+   "R2": 0.6484548317
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmax",
+   "horizon": 7,
+   "MAE": 1.9083708016,
+   "RMSE": 2.5054665654,
+   "R2": 0.6418574641
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 1,
+   "MAE": 0.9294322915,
+   "RMSE": 1.1798673149,
+   "R2": 0.9580121242
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 2,
+   "MAE": 1.456265497,
+   "RMSE": 1.8427041045,
+   "R2": 0.8967688393
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 3,
+   "MAE": 1.8567058403,
+   "RMSE": 2.3501577731,
+   "R2": 0.8306823322
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 4,
+   "MAE": 2.1637640561,
+   "RMSE": 2.7360603422,
+   "R2": 0.7683167479
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 5,
+   "MAE": 2.3994227545,
+   "RMSE": 3.0254177483,
+   "R2": 0.7136009608
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 6,
+   "MAE": 2.5873835494,
+   "RMSE": 3.249543158,
+   "R2": 0.6662141843
+  },
+  {
+   "model": "Random Forest",
+   "variable": "tmin",
+   "horizon": 7,
+   "MAE": 2.7401949621,
+   "RMSE": 3.4311868727,
+   "R2": 0.6251128209
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 1,
+   "MAE": 1.7540832339,
+   "RMSE": 5.1789531471,
+   "R2": 0.3104076854
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 2,
+   "MAE": 2.2472462804,
+   "RMSE": 5.871744581,
+   "R2": 0.1035680605
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 3,
+   "MAE": 2.502758263,
+   "RMSE": 6.0547625368,
+   "R2": 0.0334369989
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 4,
+   "MAE": 2.628747921,
+   "RMSE": 6.0172025541,
+   "R2": 0.0033315265
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 5,
+   "MAE": 2.7500568442,
+   "RMSE": 5.9422837324,
+   "R2": -0.0281082037
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 6,
+   "MAE": 2.8354758407,
+   "RMSE": 5.4609006666,
+   "R2": -0.0816789996
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "rain",
+   "horizon": 7,
+   "MAE": 2.9489501408,
+   "RMSE": 5.5093453212,
+   "R2": -0.1306196362
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 1,
+   "MAE": 1.0653336196,
+   "RMSE": 1.4322427445,
+   "R2": 0.8817400234
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 2,
+   "MAE": 1.6061278779,
+   "RMSE": 2.0977776067,
+   "R2": 0.7470425658
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 3,
+   "MAE": 1.9230868639,
+   "RMSE": 2.4758209149,
+   "R2": 0.6490696355
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 4,
+   "MAE": 2.1124291623,
+   "RMSE": 2.6985052593,
+   "R2": 0.5843888532
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 5,
+   "MAE": 2.2629259161,
+   "RMSE": 2.8660550886,
+   "R2": 0.5322722846
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 6,
+   "MAE": 2.3846930568,
+   "RMSE": 2.9989797628,
+   "R2": 0.4884564797
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmax",
+   "horizon": 7,
+   "MAE": 2.4781674634,
+   "RMSE": 3.0870024376,
+   "R2": 0.4563083965
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 1,
+   "MAE": 0.9737730988,
+   "RMSE": 1.2240604805,
+   "R2": 0.9548078173
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 2,
+   "MAE": 1.572875206,
+   "RMSE": 1.975644437,
+   "R2": 0.881336494
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 3,
+   "MAE": 2.0404736293,
+   "RMSE": 2.5544107321,
+   "R2": 0.7999725029
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 4,
+   "MAE": 2.410674668,
+   "RMSE": 3.0024928331,
+   "R2": 0.7209980382
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 5,
+   "MAE": 2.6910612188,
+   "RMSE": 3.3405888478,
+   "R2": 0.6508219705
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 6,
+   "MAE": 2.9155150451,
+   "RMSE": 3.6112561428,
+   "R2": 0.5877697613
+  },
+  {
+   "model": "HistGradientBoosting (XGBoost not installed)",
+   "variable": "tmin",
+   "horizon": 7,
+   "MAE": 3.1039836895,
+   "RMSE": 3.8365969429,
+   "R2": 0.5312900236
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 1,
+   "MAE": 1.7189423409,
+   "RMSE": 7.0460908461,
+   "R2": -0.2764532844
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 2,
+   "MAE": 2.0793261853,
+   "RMSE": 8.0167602737,
+   "R2": -0.6710167554
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 3,
+   "MAE": 2.1726428094,
+   "RMSE": 8.1171659878,
+   "R2": -0.737179879
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 4,
+   "MAE": 2.1633310392,
+   "RMSE": 8.0981759475,
+   "R2": -0.8052438548
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 5,
+   "MAE": 2.1694737907,
+   "RMSE": 7.9745643029,
+   "R2": -0.8515949341
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 6,
+   "MAE": 2.1575530614,
+   "RMSE": 7.6281459528,
+   "R2": -1.1106092274
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "rain",
+   "horizon": 7,
+   "MAE": 2.2040314052,
+   "RMSE": 7.7756960223,
+   "R2": -1.2521384409
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 1,
+   "MAE": 0.7264993855,
+   "RMSE": 1.0991016039,
+   "R2": 0.9303565607
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 2,
+   "MAE": 1.044917767,
+   "RMSE": 1.5471116562,
+   "R2": 0.8624147512
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 3,
+   "MAE": 1.2540305217,
+   "RMSE": 1.8196913742,
+   "R2": 0.8104263528
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 4,
+   "MAE": 1.3973923194,
+   "RMSE": 2.0290525374,
+   "R2": 0.7650219834
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 5,
+   "MAE": 1.5207549496,
+   "RMSE": 2.1781612985,
+   "R2": 0.7298505349
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 6,
+   "MAE": 1.6030994584,
+   "RMSE": 2.2716780563,
+   "R2": 0.7064858227
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmax",
+   "horizon": 7,
+   "MAE": 1.6564882113,
+   "RMSE": 2.2871772682,
+   "R2": 0.7015453613
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 1,
+   "MAE": 0.6410789917,
+   "RMSE": 0.8609900476,
+   "R2": 0.9776409253
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 2,
+   "MAE": 0.9659475371,
+   "RMSE": 1.294526524,
+   "R2": 0.9490526604
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 3,
+   "MAE": 1.2030991056,
+   "RMSE": 1.6140624901,
+   "R2": 0.9201363913
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 4,
+   "MAE": 1.4112694198,
+   "RMSE": 1.8943754217,
+   "R2": 0.888935466
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 5,
+   "MAE": 1.5769401761,
+   "RMSE": 2.1353240006,
+   "R2": 0.8573313936
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 6,
+   "MAE": 1.7220248077,
+   "RMSE": 2.3441704088,
+   "R2": 0.8262992805
+  },
+  {
+   "model": "Persistence (yesterday's value)",
+   "variable": "tmin",
+   "horizon": 7,
+   "MAE": 1.8567117983,
+   "RMSE": 2.5321866149,
+   "R2": 0.7958246718
+  }
+ ]
+}
