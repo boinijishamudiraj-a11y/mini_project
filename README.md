@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Climate Digital Twin of India
 
 IMD 2025 gridded data (rainfall 0.25°, Tmax/Tmin 1°) → cleaning and alignment → Random Forest + gradient boosting
@@ -57,3 +58,6 @@ without XGBoost (see NOTES.md), so re-training on your machine will replace the 
 and `POST /api/simulate` (`{state, date, temp_delta, rain_pct, window_days}`). Bad input returns HTTP 422 with an explanation.
 
 See **NOTES.md** for assumptions and what could not be done.
+=======
+# mini_project
+>>>>>>> a9811f4837e872f613a266522006cd2cb23b58d0
